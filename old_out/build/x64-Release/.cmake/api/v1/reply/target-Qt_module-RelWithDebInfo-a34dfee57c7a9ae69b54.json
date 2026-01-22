@@ -1,0 +1,1245 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "Qt/Qt_module.dll"
+		},
+		{
+			"path" : "Qt/Qt_module.lib"
+		},
+		{
+			"path" : "Qt/Qt_module.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"set_property",
+			"_populate_OpenGL_target_properties",
+			"find_package",
+			"add_compile_options",
+			"target_compile_definitions",
+			"add_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"Qt/CMakeLists.txt",
+			"iGameRendering/CMakeLists.txt",
+			"iGameRendering/Core/CMakeLists.txt",
+			"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5OpenGL/Qt5OpenGLConfig.cmake",
+			"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5Config.cmake",
+			"iGameCore/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 74,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 140,
+				"parent" : 0
+			},
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 24,
+				"parent" : 3
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 9,
+				"parent" : 5
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 49,
+				"parent" : 5
+			},
+			{
+				"command" : 1,
+				"file" : 2,
+				"line" : 73,
+				"parent" : 5
+			},
+			{
+				"command" : 4,
+				"file" : 2,
+				"line" : 66,
+				"parent" : 5
+			},
+			{
+				"file" : 4,
+				"parent" : 9
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 28,
+				"parent" : 10
+			},
+			{
+				"file" : 3,
+				"parent" : 11
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 185,
+				"parent" : 12
+			},
+			{
+				"command" : 2,
+				"file" : 3,
+				"line" : 45,
+				"parent" : 13
+			},
+			{
+				"file" : 5
+			},
+			{
+				"command" : 1,
+				"file" : 5,
+				"line" : 47,
+				"parent" : 15
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 24,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 147,
+				"parent" : 0
+			},
+			{
+				"file" : 6
+			},
+			{
+				"command" : 7,
+				"file" : 6,
+				"line" : 3,
+				"parent" : 19
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 105,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /GR /EHsc /Zi /O2 /Ob1 /DNDEBUG -std:c++17 -MD"
+				},
+				{
+					"backtrace" : 17,
+					"fragment" : "/utf-8"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 18,
+					"define" : "IG_QT_COMPILE_EXPORT"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "QT_NO_DEBUG"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 2,
+					"define" : "QT_WIDGETS_LIB"
+				},
+				{
+					"define" : "Qt_module_EXPORTS"
+				},
+				{
+					"backtrace" : 20,
+					"define" : "_USE_MATH_DEFINES"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"path" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt"
+				},
+				{
+					"path" : "C:/igame/sbx/OpeniGame (2)/Qt"
+				},
+				{
+					"backtrace" : 0,
+					"path" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/Qt_module_autogen/include"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "C:/igame/sbx/OpeniGame (2)/Qt/include"
+				},
+				{
+					"backtrace" : 21,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameRendering"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameRendering/Common/igm/include"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Common"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core/DataModel"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core/DataModel/Mesh"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/IO"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Rendering"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/MeshQualityDetection"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/PickItem"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/SurfaceMeshFilters"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/VolumeMeshFilters"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/ThirdParty"
+				},
+				{
+					"backtrace" : 2,
+					"path" : "C:/igame/sbx/OpeniGame (2)/ThirdParty/tinyXML"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include/QtOpenGL"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include/QtWidgets"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include/QtGui"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include/QtANGLE"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/include/QtCore"
+				},
+				{
+					"backtrace" : 2,
+					"isSystem" : true,
+					"path" : "D:/yjs/qt/5.14.2/msvc2017_64/./mkspecs/win32-msvc"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					2
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "coreLib::@bf6077f46216691b9404"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "iGameCore_module::@1c26c2acca91663905e9"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "renderLib::@9c73b7d066a80d308b26"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "tinyXML::@f86b21fcf681a3b284b5"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "igmLib::@115e09828f2a09056ff9"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "Qt_module_autogen::@6a49992df461ff0fe5c0"
+		}
+	],
+	"id" : "Qt_module::@6a49992df461ff0fe5c0",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "/machine:x64 /debug /INCREMENTAL",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5OpenGL.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Widgets.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "iGameRendering\\renderLib.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "iGameCore\\iGameCore_module.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\lib\\tbb.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\lib\\InstantMeshesField.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\cgns.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\libzlib.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\libhdf5.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\libszaec.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\libaec.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\cgns\\lib\\hdf5.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "\"C:\\igame\\sbx\\OpeniGame (2)\\ThirdParty\\gmsh\\lib\\gmsh.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "shlwapi.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Gui.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 2,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Core.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "iGameRendering\\Core\\coreLib.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "iGameRendering\\Common\\igm\\igmLib.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "opengl32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5OpenGL.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 14,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Widgets.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Gui.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "D:\\yjs\\qt\\5.14.2\\msvc2017_64\\lib\\Qt5Core.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 16,
+				"fragment" : "ThirdParty\\tinyXML\\tinyXML.lib",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "Qt_module",
+	"nameOnDisk" : "Qt_module.dll",
+	"paths" : 
+	{
+		"build" : "Qt",
+		"source" : "Qt"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\out\\build\\x64-Release\\Qt",
+			"sourceIndexes" : 
+			[
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\include\\IQComponents",
+			"sourceIndexes" : 
+			[
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\include\\IQCore",
+			"sourceIndexes" : 
+			[
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\include\\IQWidgets\\ColorManager",
+			"sourceIndexes" : 
+			[
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\include\\IQWidgets",
+			"sourceIndexes" : 
+			[
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\src\\IQComponents",
+			"sourceIndexes" : 
+			[
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\src\\IQCore",
+			"sourceIndexes" : 
+			[
+				57,
+				58,
+				59,
+				60,
+				61
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\src\\IQWidgets\\ColorManager",
+			"sourceIndexes" : 
+			[
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69
+			]
+		},
+		{
+			"name" : "C:\\igame\\sbx\\OpeniGame (2)\\Qt\\src\\IQWidgets",
+			"sourceIndexes" : 
+			[
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				83
+			]
+		},
+		{
+			"name" : "Resources\\UI",
+			"sourceIndexes" : 
+			[
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/Qt_module_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/qrc_iGameQtMainWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_iGameQtMainWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_Animation.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_MeshEditMode.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_QualityDetection.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_ScalarView.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_ColorManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_SetCustomScaleRange.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_SearchInfo.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_igStreamTracer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_igVector.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_TensorView.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_surfaceTriMeshingDialog.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "out/build/x64-Release/Qt/ui_quadDominantDialog.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtAnimationTreeWidget.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtAnimationTreeWidget_interpolate.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtAnimationTreeWidget_snap.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtDataRangeSlider.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtModelListView.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtPrintInfo.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQComponents/igQtProgressBarWidget.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/iGameFileDialog.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtAnimationVcrController.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtExportModule.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtFileLoader.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtFramelessWidget.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtGlobalVariable.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQCore/igQtMainWindow.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtBasicColorAreaWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtBasicColorItem.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtColorManagerWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtColorRangeSlider.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtCustomColorAreaWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtHColorAreaWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtPreviewColorAreaWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/ColorManager/igQtSVColorAreaWidget.h",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtAnimationWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtColorBarWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtEditModeWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtModelDrawWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtQuadDominantWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtQualityDetectionWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtRenderWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtScalarViewWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtSearchInfoWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtStreamTracerWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtSurfaceTriMeshingWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtTensorWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"path" : "Qt/include/IQWidgets/igQtVectorWidget.h",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtAnimationTreeWidget.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtAnimationTreeWidget_interpolate.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtAnimationTreeWidget_snap.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtDataRangeSlider.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtModelListView.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtPrintInfo.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQComponents/igQtProgressBarWidget.cpp",
+			"sourceGroupIndex" : 6
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQCore/iGameFileDialog.cpp",
+			"sourceGroupIndex" : 7
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQCore/igQtAnimationVcrController.cpp",
+			"sourceGroupIndex" : 7
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQCore/igQtFileLoader.cpp",
+			"sourceGroupIndex" : 7
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQCore/igQtFramelessWidget.cpp",
+			"sourceGroupIndex" : 7
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQCore/igQtMainWindow.cpp",
+			"sourceGroupIndex" : 7
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtBasicColorAreaWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtBasicColorItem.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtColorManagerWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtColorRangeSlider.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtCustomColorAreaWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtHColorAreaWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtPreviewColorAreaWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/ColorManager/igQtSVColorAreaWidget.cpp",
+			"sourceGroupIndex" : 8
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtAnimationWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtColorBarWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtEditModeWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtModelDrawWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtQuadDominantWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtQualityDectionWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtRenderWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtScalarViewWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtSearchInfoWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtStreamTracerWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtSurfaceTriMeshingWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtTensorWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "Qt/src/IQWidgets/igQtVectorWidget.cpp",
+			"sourceGroupIndex" : 9
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/iGameQtMainWindow.qrc",
+			"sourceGroupIndex" : 10
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/iGameQtMainWindow.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/Animation.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/MeshEditMode.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/QualityDetection.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/ScalarView.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/ColorManager.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/SetCustomScaleRange.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/SearchInfo.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/igStreamTracer.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/igVector.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/TensorView.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/surfaceTriMeshingDialog.ui",
+			"sourceGroupIndex" : 11
+		},
+		{
+			"backtrace" : 0,
+			"path" : "Qt/Resources/UI/quadDominantDialog.ui",
+			"sourceGroupIndex" : 11
+		}
+	],
+	"type" : "SHARED_LIBRARY"
+}

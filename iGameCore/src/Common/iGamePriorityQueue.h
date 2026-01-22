@@ -1,0 +1,80 @@
+#ifndef iGamePriorityQueue_h
+#define iGamePriorityQueue_h
+
+#include "iGameVectorD.h"
+
+#include <queue>
+#include <algorithm>
+#include <unordered_map>
+
+IGAME_NAMESPACE_BEGIN
+struct Item {
+	double priority;
+	int handle, uniqueId;
+	Item() : priority(static_cast<double>(1.0e+299)), handle(-1), uniqueId(-1) {};
+	Item(double priority, int handle) : priority(priority), handle(handle), uniqueId(-1) {};
+	Item(double priority, int handle, int uniqueId) : priority(priority), handle(handle), uniqueId(uniqueId) {};
+	bool operator<(const Item& other) const {
+		return priority > other.priority;
+	}
+};
+
+class iGamePriorityQueue {
+public:
+	inline void push(double p, int id) {
+		Item item(p, id, currentId);
+		queue.push(item);
+		uniqueId_map.push_back(uint8_t(1));
+		handle_to_uniqueId_map[item.handle] = currentId++;
+	}
+	inline void push(Item& item) {
+		item.uniqueId = currentId;
+		queue.push(item);
+		uniqueId_map.push_back(uint8_t(1));
+		handle_to_uniqueId_map[item.handle] = currentId++;
+	}
+	inline void push(Item item) {
+		item.uniqueId = currentId;
+		queue.push(item);
+		uniqueId_map.push_back(uint8_t(1));
+		handle_to_uniqueId_map[item.handle] = currentId++;
+	}
+	inline const Item& top() {
+		return queue.top();
+	}
+	inline void update() {
+		while (!empty() && uniqueId_map[queue.top().uniqueId] == uint8_t(0)) {
+			queue.pop();
+		}
+	}
+	inline void pop() {
+		queue.pop();
+	}
+	inline void remove(int id) {
+		//if (0 <= id && id < handle_to_uniqueId_map.size()) {
+		uniqueId_map[handle_to_uniqueId_map[id]] = uint8_t(0);
+		//}
+	}
+	inline bool empty() const {
+		return queue.empty();
+	}
+	inline void clear() {
+		currentId = 0;
+		uniqueId_map.clear();
+		handle_to_uniqueId_map.clear();
+		std::priority_queue<Item> newQueue;
+		queue.swap(newQueue);
+	}
+	inline size_t size() const {
+		return queue.size();
+	}
+
+private:
+	int currentId = 0;
+	std::priority_queue<Item> queue;
+	std::vector<uint8_t> uniqueId_map;
+	//std::vector<int> handle_to_uniqueId_map;
+	std::unordered_map<int, int> handle_to_uniqueId_map;
+};
+IGAME_NAMESPACE_END
+#endif

@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdm_tools.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qdm_tools.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_adf.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qdgenerator_adf.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_bip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:qdgenerator_bip.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC9A810A-AEFF-9A8E-7328-54D6D2D2185F}|C:\\Users\\123\\AppData\\Roaming\\Microsoft\\VisualStudio\\17.0_c530c7aa\\SingleFileISense\\_sfi_46e7ca24-2bb6-4f3f-89bc-81ec11b346c5_.vcxproj|E:\\CODE\\QUAD_MESH\\INDIRECT_QUAD\\IGAMECORE\\SRC\\FILTERS\\QUADDOMINANTGENERATOR\\RUN_INSTANT_MESH_FIELD.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{AC9A810A-AEFF-9A8E-7328-54D6D2D2185F}|C:\\Users\\123\\AppData\\Roaming\\Microsoft\\VisualStudio\\17.0_c530c7aa\\SingleFileISense\\_sfi_46e7ca24-2bb6-4f3f-89bc-81ec11b346c5_.vcxproj|solutionrelative:RUN_INSTANT_MESH_FIELD.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\iGameFilterExport.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\TMeshType.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TMeshType.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "qdm_tools.cpp",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdm_tools.cpp",
+              "RelativeDocumentMoniker": "qdm_tools.cpp",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdm_tools.cpp",
+              "RelativeToolTip": "qdm_tools.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-13T05:28:15.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "qdgenerator_bip.cpp",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_bip.cpp",
+              "RelativeDocumentMoniker": "qdgenerator_bip.cpp",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_bip.cpp",
+              "RelativeToolTip": "qdgenerator_bip.cpp",
+              "ViewState": "AgIAAEMQAAAAAAAAAAAAACoQAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-13T05:26:57.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "run_instant_mesh_field.h",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\run_instant_mesh_field.h",
+              "RelativeDocumentMoniker": "run_instant_mesh_field.h",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\run_instant_mesh_field.h",
+              "RelativeToolTip": "run_instant_mesh_field.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-13T05:26:36.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "iGameFilterExport.h",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\iGameFilterExport.h",
+              "RelativeDocumentMoniker": "..\\iGameFilterExport.h",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\iGameFilterExport.h",
+              "RelativeToolTip": "..\\iGameFilterExport.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-13T05:26:21.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TMeshType.h",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\TMeshType.h",
+              "RelativeDocumentMoniker": "TMeshType.h",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\TMeshType.h",
+              "RelativeToolTip": "TMeshType.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-13T05:25:53.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "qdgenerator_adf.cpp",
+              "DocumentMoniker": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_adf.cpp",
+              "RelativeDocumentMoniker": "qdgenerator_adf.cpp",
+              "ToolTip": "E:\\Code\\quad_mesh\\indirect_quad\\iGameCore\\src\\Filters\\QuadDominantGenerator\\qdgenerator_adf.cpp",
+              "RelativeToolTip": "qdgenerator_adf.cpp",
+              "ViewState": "AgIAAI0GAAAAAAAAAAAAAK0GAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-13T05:25:41.799Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

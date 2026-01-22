@@ -1,0 +1,307 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						4,
+						5,
+						9
+					],
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "ThirdParty",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"jsonFile" : "directory-ThirdParty-RelWithDebInfo-7af30cb6e099ffd57e57.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "ThirdParty"
+				},
+				{
+					"build" : "ThirdParty/tinyXML",
+					"jsonFile" : "directory-ThirdParty.tinyXML-RelWithDebInfo-ed769207554591b1c63e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "ThirdParty/tinyXML",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "ThirdParty/InstantMeshesField",
+					"jsonFile" : "directory-ThirdParty.InstantMeshesField-RelWithDebInfo-dd32d8ff271a2d18643d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.25"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "ThirdParty/InstantMeshesField",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "iGameCore",
+					"jsonFile" : "directory-iGameCore-RelWithDebInfo-0ecd695cb67983d63d96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "iGameCore",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "iGameRendering",
+					"childIndexes" : 
+					[
+						6,
+						8
+					],
+					"jsonFile" : "directory-iGameRendering-RelWithDebInfo-c885071d1915ae600f53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "iGameRendering",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "iGameRendering/Common",
+					"childIndexes" : 
+					[
+						7
+					],
+					"jsonFile" : "directory-iGameRendering.Common-RelWithDebInfo-3fd5fd431c535790c4cc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Common"
+				},
+				{
+					"build" : "iGameRendering/Common/igm",
+					"jsonFile" : "directory-iGameRendering.Common.igm-RelWithDebInfo-97b7bfdeda38f6fe5c07.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Common/igm",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "iGameRendering/Core",
+					"jsonFile" : "directory-iGameRendering.Core-RelWithDebInfo-4d045af42a3ba8daac4d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Core",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "Qt",
+					"jsonFile" : "directory-Qt-RelWithDebInfo-4ef01b6f754a11db93d7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Qt",
+					"targetIndexes" : 
+					[
+						2,
+						3
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						4,
+						9
+					],
+					"name" : "OpeniGame",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						5,
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "InstantMeshesField",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5,
+						6,
+						7,
+						8
+					],
+					"name" : "IGRENDERER",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 3,
+					"id" : "InstantMeshesField::@76bcc0c7dd9b39aca34d",
+					"jsonFile" : "target-InstantMeshesField-RelWithDebInfo-856aef934e2e64a938bd.json",
+					"name" : "InstantMeshesField",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpeniGame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpeniGame-RelWithDebInfo-2b899a01916ffb9d82d1.json",
+					"name" : "OpeniGame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "Qt_module::@6a49992df461ff0fe5c0",
+					"jsonFile" : "target-Qt_module-RelWithDebInfo-a34dfee57c7a9ae69b54.json",
+					"name" : "Qt_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "Qt_module_autogen::@6a49992df461ff0fe5c0",
+					"jsonFile" : "target-Qt_module_autogen-RelWithDebInfo-35917851dcdb549e98c2.json",
+					"name" : "Qt_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "coreLib::@bf6077f46216691b9404",
+					"jsonFile" : "target-coreLib-RelWithDebInfo-5373149b37ba631a4685.json",
+					"name" : "coreLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "iGameCore_module::@1c26c2acca91663905e9",
+					"jsonFile" : "target-iGameCore_module-RelWithDebInfo-95aa4d91a9929c47e29a.json",
+					"name" : "iGameCore_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "igmLib::@115e09828f2a09056ff9",
+					"jsonFile" : "target-igmLib-RelWithDebInfo-dc14a538909855b67e25.json",
+					"name" : "igmLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "renderLib::@9c73b7d066a80d308b26",
+					"jsonFile" : "target-renderLib-RelWithDebInfo-c5bbffbea32704cdde30.json",
+					"name" : "renderLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "tinyXML::@f86b21fcf681a3b284b5",
+					"jsonFile" : "target-tinyXML-RelWithDebInfo-88c990442a1bfafa33a2.json",
+					"name" : "tinyXML",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release",
+		"source" : "C:/igame/sbx/OpeniGame (2)"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

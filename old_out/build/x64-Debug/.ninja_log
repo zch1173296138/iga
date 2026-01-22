@@ -1,0 +1,129 @@
+# ninja log v5
+2419	12637	7513631774591596	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameOBJReader.cpp.obj	77093fdd3e5c7be
+2367	12181	7513631770222363	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameFileIO.cpp.obj	5b831e523206eed5
+1500	11639	7513631764650970	iGameCore/CMakeFiles/iGameCore_module.dir/src/Filters/QuadDominantGenerator/qdgenerator_bip.cpp.obj	458f27253359dba5
+2	35	0	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	541f3a5660295186
+14981	16849	7513631817069255	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/mat2.cpp.obj	d70e39da4e19e8fd
+30468	33150	7513631980121852	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtHColorAreaWidget.cpp.obj	cf319a2236b34b23
+14701	16695	7513631815599316	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/vec4.cpp.obj	5eb0ac441831e079
+51	1355	7513631662200485	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameObject.cpp.obj	33a80e354c9aabbd
+16	561	7513631654170124	ThirdParty/tinyXML/CMakeFiles/tinyXML.dir/tinystr.cpp.obj	69662d16ec83a236
+39	2031	7513631668838458	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/DataModel/Mesh/iGameVolumeMeshBase.cpp.obj	6a5d9c234abcf49f
+4636	17553	7513631824040069	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameMESHReader.cpp.obj	d877b896ab66eeca
+19	619	7513631654688723	ThirdParty/tinyXML/CMakeFiles/tinyXML.dir/tinyxmlparser.cpp.obj	d66a015131d7d788
+13	591	7513631654569049	ThirdParty/tinyXML/CMakeFiles/tinyXML.dir/tinyxmlerror.cpp.obj	fcb1561ee47d5a6
+27	1405	7513631662669232	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameByteSwap.cpp.obj	54532ca47c794444
+603	2419	7513631672829706	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameLinkArray.cpp.obj	849b215d5b93a9ba
+9	603	7513631654379558	ThirdParty/tinyXML/CMakeFiles/tinyXML.dir/tinyxml.cpp.obj	748743f48ea43396
+591	10218	7513631750440343	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameStreamTracer.cpp.obj	c332752681b5bf8c
+14593	16646	7513631814929336	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/vec3.cpp.obj	e492f20f98474f9f
+620	830	7513631656725118	ThirdParty/tinyXML/tinyXML.lib	fc34ef6b37346169
+43	1499	7513631663596750	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameDataArray.cpp.obj	5d3822dcf89877c9
+12892	14592	7513631794540610	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/common.cpp.obj	978f06c3d6059fd7
+11644	21937	7513631867869967	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameVTSReader.cpp.obj	7df3b5b8540f271d
+32	1571	7513631664264961	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameColorMap.cpp.obj	bd1568748de91b04
+11442	21821	7513631866720449	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameSTLReader.cpp.obj	dfac374670f8db93
+30527	33121	7513631979692997	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtPreviewColorAreaWidget.cpp.obj	53010851b64ad018
+58	1693	7513631665571472	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameStaticLinkArray.cpp.obj	64ebb95901f18dff
+27389	27566	7513631924398268	Qt/qrc_iGameQtMainWindow.cpp	6b8dca7c695bc934
+25398	27330	0	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/CMakeFiles/Qt_module_autogen	6ae6339c6a5363c5
+562	2165	7513631670098906	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameScalarsToColors.cpp.obj	c8fc1168dbc06c47
+12181	13977	7513631788416102	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameXMLParser.cpp.obj	804f78c315f1c868
+35	2366	7513631672309678	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/DataModel/Mesh/iGameSurfaceMeshBase.cpp.obj	758ff7e65ec3702c
+27573	28758	7513631936212162	Qt/CMakeFiles/Qt_module.dir/qrc_iGameQtMainWindow.cpp.obj	34cb0a416c490a0f
+24	3005	7513631678629824	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/DataModel/iGameDataSet.cpp.obj	32ec0df6d1d4bcd9
+832	4633	7513631694929564	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameTensorRepresentation.cpp.obj	68ef8d940af1847d
+15698	24101	7513631889600332	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererOpenGL.cpp.obj	a91dbf9aae1dd3c9
+47	8688	7513631734950055	iGameCore/CMakeFiles/iGameCore_module.dir/src/Core/iGameModelColorManager.cpp.obj	5641824c12efce44
+1572	12891	7513631777281342	iGameCore/CMakeFiles/iGameCore_module.dir/src/Filters/QuadDominantGenerator/qdgenerator_adf.cpp.obj	237e9aad4c1138a
+54	9702	7513631745390258	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameCGNSReader.cpp.obj	616ef57b8969508a
+17185	24545	7513631894054790	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererAxesActor.cpp.obj	c060009be2f119d4
+1694	10179	7513631749880402	iGameCore/CMakeFiles/iGameCore_module.dir/src/Filters/PickItem/iGamePickItem.cpp.obj	92974c845eee1c76
+25398	27330	0	Qt/CMakeFiles/Qt_module_autogen	6ae6339c6a5363c5
+1358	10984	7513631757964288	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameCADReader.cpp.obj	4f1a1e8e71e02756
+2032	11441	7513631762811068	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameFileReader.cpp.obj	4f3989589b598c02
+2165	12799	7513631776441150	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameMSHReader.cpp.obj	12bef1eec70c4be2
+10219	12899	7513631777481138	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameVTMReader.cpp.obj	a59f0a35d52fc5e7
+12800	13005	7513631778756325	iGameRendering/CMakeFiles/renderLib.dir/dummy.cpp.obj	bce9d01df5c7459a
+12899	14700	7513631795550265	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/igm_clip.cpp.obj	6e7fa550bf71f992
+3006	14386	7513631792200038	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameOFFReader.cpp.obj	18b6e7b962ba0864
+1406	15696	7513631805239724	iGameCore/CMakeFiles/iGameCore_module.dir/src/Filters/QuadDominantGenerator/qdm_tools.cpp.obj	450c936e9b313d0f
+13005	14980	7513631798469977	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/mat4.cpp.obj	6a89d4576051ba5d
+14387	16458	7513631813020476	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/vec2.cpp.obj	f3cd39ca7ae1c11a
+27337	27473	7513631922722754	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_iGameQtMainWindow.h	4d4d9457a183c96c
+13977	15912	7513631807569308	iGameRendering/Common/igm/CMakeFiles/igmLib.dir/src/mat3.cpp.obj	c2398a487f186610
+27337	27473	7513631922722754	Qt/ui_iGameQtMainWindow.h	4d4d9457a183c96c
+16459	24505	7513631893586048	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererBase.cpp.obj	890320b7573f20f1
+17554	25247	7513631901086257	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererOctree.cpp.obj	e1086211b20450dd
+16855	17185	7513631820039640	iGameRendering/Common/igm/igmLib.lib	e7a8854342ba6d7a
+8689	20363	7513631852079986	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGamePVDReader.cpp.obj	3f225c24f2698b0a
+27379	27476	7513631923211455	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_SetCustomScaleRange.h	6a809c884c120121
+25356	25398	7513631902701513	iGameRendering/renderLib.lib	2bacc1e446c62bca
+9703	20646	7513631854810224	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameVTKReader.cpp.obj	648edf881ee88677
+16696	24862	7513631897225238	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererActor.cpp.obj	7197fe0863330fd7
+10179	20835	7513631856810130	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameVTKAbstractReader.cpp.obj	94ca7b775b885197
+30281	32686	7513631975488923	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtCustomColorAreaWidget.cpp.obj	debc545846d245d0
+25247	25356	7513631902172919	iGameRendering/Core/coreLib.lib	18e493cadd97bc6e
+25398	27330	0	Qt/Qt_module_autogen/mocs_compilation.cpp	6ae6339c6a5363c5
+10985	21437	7513631862915302	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGamePLYReader.cpp.obj	345b398fc7843edc
+12642	22427	7513631872837115	iGameCore/CMakeFiles/iGameCore_module.dir/src/IO/iGameVTUReader.cpp.obj	75ff7029756524d7
+22427	23075	7513631878521297	iGameCore/iGameCore_module.lib	5cd6e9e5c710f6dc
+27614	30260	7513631950920919	Qt/CMakeFiles/Qt_module.dir/src/IQCore/igQtFramelessWidget.cpp.obj	f234933926d8f6b1
+15913	23831	7513631886917448	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameRendererInteractor.cpp.obj	232405b830882985
+27449	27504	7513631923779919	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_SearchInfo.h	505052ab1cad2712
+16646	24686	7513631895468878	iGameRendering/Core/CMakeFiles/coreLib.dir/iGameBillboardTextActor.cpp.obj	eb049eee219d223
+25398	27330	0	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/Qt_module_autogen/mocs_compilation.cpp	6ae6339c6a5363c5
+27330	27473	7513631922692828	Qt/ui_QualityDetection.h	121ab2746a046d7a
+27330	27473	7513631922692828	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_QualityDetection.h	121ab2746a046d7a
+27344	27474	7513631922682863	Qt/ui_ScalarView.h	b8001d0972de829e
+40329	49895	7513632147532206	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtStreamTracerWidget.cpp.obj	d7178b8e1b108681
+27344	27474	7513631922682863	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_ScalarView.h	b8001d0972de829e
+30270	40329	7513632051552780	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtColorRangeSlider.cpp.obj	20653159a0f3fa7f
+27352	27474	7513631922762642	Qt/ui_ColorManager.h	8a9174bf31c05df7
+27352	27474	7513631922762642	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_ColorManager.h	8a9174bf31c05df7
+27361	27475	7513631922872348	Qt/ui_Animation.h	cc156b1b6d1b018e
+27361	27475	7513631922872348	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_Animation.h	cc156b1b6d1b018e
+27370	27475	7513631923051878	Qt/ui_MeshEditMode.h	352a5d9da1198438
+27370	27475	7513631923051878	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_MeshEditMode.h	352a5d9da1198438
+27379	27476	7513631923211455	Qt/ui_SetCustomScaleRange.h	6a809c884c120121
+27400	27476	7513631923321147	Qt/ui_igVector.h	c58858e3dadfcf0a
+27400	27476	7513631923321147	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_igVector.h	c58858e3dadfcf0a
+27411	27477	7513631923420882	Qt/ui_TensorView.h	df3a0220b1e3dfca
+27411	27477	7513631923420882	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_TensorView.h	df3a0220b1e3dfca
+27423	27487	7513631923560502	Qt/ui_surfaceTriMeshingDialog.h	768a674236041b1d
+27423	27487	7513631923560502	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_surfaceTriMeshingDialog.h	768a674236041b1d
+27438	27496	7513631923670240	Qt/ui_quadDominantDialog.h	a9cdda927394de23
+27438	27496	7513631923670240	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_quadDominantDialog.h	a9cdda927394de23
+27449	27504	7513631923779919	Qt/ui_SearchInfo.h	505052ab1cad2712
+27460	27511	7513631923839757	Qt/ui_igStreamTracer.h	5a4549171f172e43
+27460	27511	7513631923839757	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/ui_igStreamTracer.h	5a4549171f172e43
+27580	30526	7513631953420553	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtAnimationTreeWidget_snap.cpp.obj	d864b394bb165a1e
+27389	27566	7513631924398268	C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug/Qt/qrc_iGameQtMainWindow.cpp	6b8dca7c695bc934
+27598	29768	7513631946230718	Qt/CMakeFiles/Qt_module.dir/src/IQCore/igQtAnimationVcrController.cpp.obj	1f0d7fd7269859db
+27583	30180	7513631950192879	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtDataRangeSlider.cpp.obj	af8b607c5815e3e4
+27607	30280	7513631951350999	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtPrintInfo.cpp.obj	2bddbcd2ae2f969c
+27576	30451	7513631953081465	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtAnimationTreeWidget.cpp.obj	952581a735efb0d9
+27587	30468	7513631953290904	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtAnimationTreeWidget_interpolate.cpp.obj	96a257fb50c24d78
+27602	30539	7513631953580128	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtModelListView.cpp.obj	e22bb30d196e8bba
+27610	30742	7513631955960196	Qt/CMakeFiles/Qt_module.dir/src/IQCore/iGameFileDialog.cpp.obj	2ef38be8b2f9d9cc
+28759	31395	7513631962572717	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtBasicColorAreaWidget.cpp.obj	8f372e692e0ecd7e
+29769	32315	7513631971738645	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtBasicColorItem.cpp.obj	6c02616ca88359ab
+30540	33269	7513631981323745	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtSVColorAreaWidget.cpp.obj	88c942eaf75b7ab
+30181	33574	7513631984305773	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/ColorManager/igQtColorManagerWidget.cpp.obj	c12eb7841f137312
+30743	34066	7513631989162994	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtAnimationWidget.cpp.obj	313cbeef70c47d7e
+27594	36749	7513632015978964	Qt/CMakeFiles/Qt_module.dir/src/IQComponents/igQtProgressBarWidget.cpp.obj	5242e7b91de7ea5b
+27590	37307	7513632021559407	Qt/CMakeFiles/Qt_module.dir/src/IQCore/igQtFileLoader.cpp.obj	bb37b8cef6e6ff5f
+33151	38385	7513632032362871	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtRenderWidget.cpp.obj	6b6d20573ed9234d
+30452	40854	7513632056876950	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtColorBarWidget.cpp.obj	88d87d6cf7dd28ea
+31396	41860	7513632066980433	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtEditModeWidget.cpp.obj	d3951c4022f1f293
+27569	44227	7513632090239311	Qt/CMakeFiles/Qt_module.dir/Qt_module_autogen/mocs_compilation.cpp.obj	7a765303c7866b4f
+33269	44578	7513632094199522	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtQualityDectionWidget.cpp.obj	da682c6106e55b37
+27566	44964	7513632097849895	Qt/CMakeFiles/Qt_module.dir/src/IQCore/igQtMainWindow.cpp.obj	3ab61a8716c942b3
+33574	44970	7513632098049751	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtScalarViewWidget.cpp.obj	62640ad41f70b5bc
+34067	45429	7513632102779566	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtSearchInfoWidget.cpp.obj	9c6d4472bb5b3fd9
+36750	47920	7513632127688638	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtTensorWidget.cpp.obj	43031b427acba0b2
+38385	48606	7513632134599782	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtVectorWidget.cpp.obj	c2d8e64a6dfc0715
+32316	48748	7513632135938874	CMakeFiles/OpeniGame.dir/main.cpp.obj	7d28c44d2d84adf5
+33122	48912	7513632137597888	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtModelDrawWidget.cpp.obj	d43b2734a6f96c14
+32687	49279	7513632141294173	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtQuadDominantWidget.cpp.obj	3218a5dc0bd7b5f2
+37307	51114	7513632159672181	Qt/CMakeFiles/Qt_module.dir/src/IQWidgets/igQtSurfaceTriMeshingWidget.cpp.obj	61eb6d0672aff948

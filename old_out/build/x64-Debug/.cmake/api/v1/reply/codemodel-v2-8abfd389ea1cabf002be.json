@@ -1,0 +1,307 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						4,
+						5,
+						9
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "ThirdParty",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"jsonFile" : "directory-ThirdParty-Debug-7af30cb6e099ffd57e57.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "ThirdParty"
+				},
+				{
+					"build" : "ThirdParty/tinyXML",
+					"jsonFile" : "directory-ThirdParty.tinyXML-Debug-ed769207554591b1c63e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "ThirdParty/tinyXML",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "ThirdParty/InstantMeshesField",
+					"jsonFile" : "directory-ThirdParty.InstantMeshesField-Debug-dd32d8ff271a2d18643d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.25"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "ThirdParty/InstantMeshesField",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "iGameCore",
+					"jsonFile" : "directory-iGameCore-Debug-0ecd695cb67983d63d96.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "iGameCore",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "iGameRendering",
+					"childIndexes" : 
+					[
+						6,
+						8
+					],
+					"jsonFile" : "directory-iGameRendering-Debug-c885071d1915ae600f53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "iGameRendering",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "iGameRendering/Common",
+					"childIndexes" : 
+					[
+						7
+					],
+					"jsonFile" : "directory-iGameRendering.Common-Debug-3fd5fd431c535790c4cc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Common"
+				},
+				{
+					"build" : "iGameRendering/Common/igm",
+					"jsonFile" : "directory-iGameRendering.Common.igm-Debug-97b7bfdeda38f6fe5c07.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 6,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Common/igm",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "iGameRendering/Core",
+					"jsonFile" : "directory-iGameRendering.Core-Debug-4d045af42a3ba8daac4d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 5,
+					"projectIndex" : 2,
+					"source" : "iGameRendering/Core",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "Qt",
+					"jsonFile" : "directory-Qt-Debug-4ef01b6f754a11db93d7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.19.2"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Qt",
+					"targetIndexes" : 
+					[
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						4,
+						9
+					],
+					"name" : "OpeniGame",
+					"targetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						5,
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "InstantMeshesField",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5,
+						6,
+						7,
+						8
+					],
+					"name" : "IGRENDERER",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 3,
+					"id" : "InstantMeshesField::@76bcc0c7dd9b39aca34d",
+					"jsonFile" : "target-InstantMeshesField-Debug-7697e3bba0821c826ad5.json",
+					"name" : "InstantMeshesField",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpeniGame::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpeniGame-Debug-b3cfd12458dba5c02788.json",
+					"name" : "OpeniGame",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "Qt_module::@6a49992df461ff0fe5c0",
+					"jsonFile" : "target-Qt_module-Debug-1ae9b7d22670d5bddd40.json",
+					"name" : "Qt_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "Qt_module_autogen::@6a49992df461ff0fe5c0",
+					"jsonFile" : "target-Qt_module_autogen-Debug-4bd9ef07614b3cf28ef3.json",
+					"name" : "Qt_module_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "coreLib::@bf6077f46216691b9404",
+					"jsonFile" : "target-coreLib-Debug-3d619a0e1b624559cc06.json",
+					"name" : "coreLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "iGameCore_module::@1c26c2acca91663905e9",
+					"jsonFile" : "target-iGameCore_module-Debug-00ad6df12c7194d22aac.json",
+					"name" : "iGameCore_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "igmLib::@115e09828f2a09056ff9",
+					"jsonFile" : "target-igmLib-Debug-2d5f84d86c083095d9a0.json",
+					"name" : "igmLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "renderLib::@9c73b7d066a80d308b26",
+					"jsonFile" : "target-renderLib-Debug-fe61bcf0e76d73a937f5.json",
+					"name" : "renderLib",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "tinyXML::@f86b21fcf681a3b284b5",
+					"jsonFile" : "target-tinyXML-Debug-211bfb026c9dbf4563ab.json",
+					"name" : "tinyXML",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Debug",
+		"source" : "C:/igame/sbx/OpeniGame (2)"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

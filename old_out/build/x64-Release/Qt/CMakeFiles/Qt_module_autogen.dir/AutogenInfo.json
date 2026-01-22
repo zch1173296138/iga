@@ -1,0 +1,547 @@
+{
+	"BUILD_DIR" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/Qt_module_autogen",
+	"CMAKE_BINARY_DIR" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/igame/sbx/OpeniGame (2)/Qt",
+	"CMAKE_EXECUTABLE" : "D:/\u8f6f\u4ef6/vs/ide/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"C:/igame/sbx/OpeniGame (2)/Qt/CMakeLists.txt",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5ConfigVersion.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5Config.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5ModuleLocation.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigVersion.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfig.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigExtras.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreMacros.cmake",
+		"D:/\u8f6f\u4ef6/vs/ide/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.27/Modules/CMakeParseArguments.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfigVersion.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QGifPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QICNSPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QICOPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QJpegPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QMinimalIntegrationPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QOffscreenIntegrationPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QSvgIconPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QSvgPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTgaPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTiffPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTuioTouchPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWbmpPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWebpPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsIntegrationPlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QXdgDesktopPortalThemePlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5Widgets_QWindowsVistaStylePlugin.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake",
+		"D:/\u8f6f\u4ef6/vs/ide/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.27/Modules/CMakeParseArguments.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5OpenGL/Qt5OpenGLConfigVersion.cmake",
+		"D:/yjs/qt/5.14.2/msvc2017_64/lib/cmake/Qt5OpenGL/Qt5OpenGLConfig.cmake",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/iGameQtMainWindow.qrc"
+	],
+	"CMAKE_SOURCE_DIR" : "C:/igame/sbx/OpeniGame (2)",
+	"DEP_FILE" : "",
+	"DEP_FILE_RULE_NAME" : "",
+	"HEADERS" : 
+	[
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtAnimationTreeWidget.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtAnimationTreeWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtAnimationTreeWidget_interpolate.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtAnimationTreeWidget_interpolate.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtAnimationTreeWidget_snap.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtAnimationTreeWidget_snap.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtDataRangeSlider.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtDataRangeSlider.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtModelListView.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtModelListView.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtPrintInfo.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtPrintInfo.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQComponents/igQtProgressBarWidget.h",
+			"MU",
+			"MRYKGJYVYV/moc_igQtProgressBarWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/iGameFileDialog.h",
+			"MU",
+			"SXZWI2HA4I/moc_iGameFileDialog.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtAnimationVcrController.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtAnimationVcrController.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtExportModule.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtExportModule.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtFileLoader.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtFileLoader.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtFramelessWidget.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtFramelessWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtGlobalVariable.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtGlobalVariable.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQCore/igQtMainWindow.h",
+			"MU",
+			"SXZWI2HA4I/moc_igQtMainWindow.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtBasicColorAreaWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtBasicColorAreaWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtBasicColorItem.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtBasicColorItem.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtColorManagerWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtColorManagerWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtColorRangeSlider.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtColorRangeSlider.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtCustomColorAreaWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtCustomColorAreaWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtHColorAreaWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtHColorAreaWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtPreviewColorAreaWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtPreviewColorAreaWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/ColorManager/igQtSVColorAreaWidget.h",
+			"MU",
+			"272W4A6Z7K/moc_igQtSVColorAreaWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtAnimationWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtAnimationWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtColorBarWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtColorBarWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtEditModeWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtEditModeWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtModelDrawWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtModelDrawWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtQuadDominantWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtQuadDominantWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtQualityDetectionWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtQualityDetectionWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtRenderWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtRenderWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtScalarViewWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtScalarViewWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtSearchInfoWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtSearchInfoWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtStreamTracerWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtStreamTracerWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtSurfaceTriMeshingWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtSurfaceTriMeshingWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtTensorWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtTensorWidget.cpp",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/include/IQWidgets/igQtVectorWidget.h",
+			"MU",
+			"3Y744D4KNR/moc_igQtVectorWidget.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/Qt_module_autogen/include",
+	"MOC_COMPILATION_FILE" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/Qt_module_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"IG_QT_COMPILE_EXPORT",
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_OPENGL_LIB",
+		"QT_WIDGETS_LIB",
+		"Qt_module_EXPORTS",
+		"WIN32",
+		"_USE_MATH_DEFINES"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt",
+		"C:/igame/sbx/OpeniGame (2)/Qt",
+		"C:/igame/sbx/OpeniGame (2)/Qt/include",
+		"C:/igame/sbx/OpeniGame (2)/iGameRendering",
+		"C:/igame/sbx/OpeniGame (2)/iGameRendering/Common/igm/include",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Common",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core/DataModel",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Core/DataModel/Mesh",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/IO",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Rendering",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/MeshQualityDetection",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/PickItem",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/SurfaceMeshFilters",
+		"C:/igame/sbx/OpeniGame (2)/iGameCore/src/Filters/VolumeMeshFilters",
+		"C:/igame/sbx/OpeniGame (2)/ThirdParty",
+		"C:/igame/sbx/OpeniGame (2)/ThirdParty/tinyXML",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include/QtOpenGL",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include/QtWidgets",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include/QtGui",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include/QtANGLE",
+		"D:/yjs/qt/5.14.2/msvc2017_64/include/QtCore",
+		"D:/yjs/qt/5.14.2/msvc2017_64/mkspecs/win32-msvc"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : [],
+	"MOC_PREDEFS_FILE" : "",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : 
+	[
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/qrc_iGameQtMainWindow.cpp",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_Animation.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_ColorManager.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_MeshEditMode.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_QualityDetection.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_ScalarView.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_SearchInfo.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_SetCustomScaleRange.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_TensorView.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_iGameQtMainWindow.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_igStreamTracer.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_igVector.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_quadDominantDialog.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_surfaceTriMeshingDialog.h"
+	],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/CMakeFiles/Qt_module_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "D:/yjs/qt/5.14.2/msvc2017_64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "D:/yjs/qt/5.14.2/msvc2017_64/bin/uic.exe",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 14,
+	"SETTINGS_FILE" : "C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/CMakeFiles/Qt_module_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtAnimationTreeWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtAnimationTreeWidget_interpolate.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtAnimationTreeWidget_snap.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtDataRangeSlider.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtModelListView.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtPrintInfo.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQComponents/igQtProgressBarWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQCore/iGameFileDialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQCore/igQtAnimationVcrController.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQCore/igQtFileLoader.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQCore/igQtFramelessWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQCore/igQtMainWindow.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtBasicColorAreaWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtBasicColorItem.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtColorManagerWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtColorRangeSlider.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtCustomColorAreaWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtHColorAreaWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtPreviewColorAreaWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/ColorManager/igQtSVColorAreaWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtAnimationWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtColorBarWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtEditModeWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtModelDrawWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtQuadDominantWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtQualityDectionWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtRenderWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtScalarViewWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtSearchInfoWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtStreamTracerWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtSurfaceTriMeshingWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtTensorWidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/igame/sbx/OpeniGame (2)/Qt/src/IQWidgets/igQtVectorWidget.cpp",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [ "C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI" ],
+	"UIC_SKIP" : 
+	[
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/Animation.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/ColorManager.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/MeshEditMode.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/QualityDetection.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/ScalarView.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/SearchInfo.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/SetCustomScaleRange.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/TensorView.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/iGameQtMainWindow.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/igStreamTracer.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/igVector.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/quadDominantDialog.ui",
+		"C:/igame/sbx/OpeniGame (2)/Qt/Resources/UI/surfaceTriMeshingDialog.ui",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/qrc_iGameQtMainWindow.cpp",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_Animation.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_ColorManager.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_MeshEditMode.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_QualityDetection.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_ScalarView.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_SearchInfo.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_SetCustomScaleRange.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_TensorView.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_iGameQtMainWindow.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_igStreamTracer.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_igVector.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_quadDominantDialog.h",
+		"C:/igame/sbx/OpeniGame (2)/out/build/x64-Release/Qt/ui_surfaceTriMeshingDialog.h"
+	],
+	"UIC_UI_FILES" : [],
+	"VERBOSITY" : 0
+}
